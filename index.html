@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- All product images link to #pricing -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RFLXT — Limited Edition Collection</title>
+<meta name="description" content="RFLXT Limited Edition varsity jacket and Freedom pendant. Only 500 made. Premium wool, leather, and 14K gold.">
+<link rel="canonical" href="https://rflxtofficial.com">
+<meta property="og:title" content="RFLXT — The Freedom Collection">
+<meta property="og:description" content="Limited to 500 worldwide. Varsity jacket + 14K gold Freedom pendant. Heritage meets the street.">
+<meta property="og:url" content="https://rflxtofficial.com">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+<!-- Google Ads Tag — Replace AW-XXXXXXXXXX with your Conversion ID from ads.google.com -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-XXXXXXXXXX');
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#000;--white:#fff;--text:#f5f5f7;--muted:#86868b;--muted2:#6e6e73;
+  --surface:#1d1d1f;--surface2:#2d2d2f;
+  --accent:#0071e3;--accent2:#2997ff;
+}
+html{font-size:16px;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Helvetica Neue',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;height:52px;background:rgba(0,0,0,0.8);backdrop-filter:saturate(180%) blur(20px);display:flex;align-items:center;justify-content:space-between;padding:0 24px;border-bottom:1px solid rgba(255,255,255,0.08)}
+.nav-brand{display:flex;align-items:center;gap:10px}
+.nav-brand svg{height:20px}
+.nav-brand .brand-text{font-size:16px;font-weight:800;color:var(--white);letter-spacing:6px;text-transform:uppercase}
+.nav-right{display:flex;align-items:center;gap:20px}
+.nav-right a{font-size:12px;color:var(--muted);text-decoration:none;transition:color 0.2s}
+.nav-right a:hover{color:var(--white)}
+.nav-buy{background:var(--accent);color:#fff;padding:5px 14px;border-radius:980px;font-size:12px;font-weight:600;text-decoration:none;transition:all 0.2s}
+.nav-buy:hover{background:var(--accent2)}
+
+/* ── HERO (Apple-style full-bleed) ── */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 80px;position:relative}
+.hero-eyebrow{font-size:17px;font-weight:600;color:var(--accent2);margin-bottom:12px;letter-spacing:-0.2px}
+.hero h1{font-size:clamp(48px,8vw,80px);font-weight:900;letter-spacing:-3px;line-height:1;margin-bottom:8px;color:var(--white)}
+.hero .hero-sub{font-size:clamp(20px,3vw,28px);font-weight:300;color:var(--muted);letter-spacing:-0.5px;margin-bottom:48px}
+.hero-image-wrap{position:relative;width:100%;max-width:680px;margin:0 auto}
+.hero-image-wrap img{width:100%;border-radius:24px}
+.hero-image-wrap::after{content:'';position:absolute;bottom:-60px;left:50%;transform:translateX(-50%);width:80%;height:120px;background:radial-gradient(ellipse,rgba(0,113,227,0.15),transparent);filter:blur(40px)}
+.hero-scroll{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);color:var(--muted);font-size:12px;font-weight:500;display:flex;flex-direction:column;align-items:center;gap:8px;animation:float 2s ease-in-out infinite}
+.hero-scroll .chevron{width:24px;height:24px;border:2px solid var(--muted2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px}
+@keyframes float{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+
+/* ── PRODUCT SHOWCASE (alternating) ── */
+.showcase{padding:120px 24px;max-width:1080px;margin:0 auto}
+.showcase-block{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;margin-bottom:160px}
+.showcase-block.reverse{direction:rtl}
+.showcase-block.reverse > *{direction:ltr}
+.showcase-img img{width:100%;border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,0.5)}
+.showcase-text .label{font-size:12px;font-weight:700;color:var(--accent2);text-transform:uppercase;letter-spacing:2px;margin-bottom:12px}
+.showcase-text h2{font-size:40px;font-weight:800;letter-spacing:-1.5px;line-height:1.1;margin-bottom:16px;color:var(--white)}
+.showcase-text p{font-size:17px;font-weight:400;line-height:1.6;color:var(--muted);max-width:420px}
+
+/* ── STATS STRIP ── */
+.stats{padding:60px 24px;background:var(--surface);border-top:1px solid rgba(255,255,255,0.06);border-bottom:1px solid rgba(255,255,255,0.06)}
+.stats-inner{max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stat-num{font-size:42px;font-weight:900;letter-spacing:-2px;color:var(--white)}
+.stat-label{font-size:12px;color:var(--muted);font-weight:500;margin-top:4px;letter-spacing:0.5px}
+
+/* ── PRICING (Apple-guided) ── */
+.pricing-section{padding:120px 24px;text-align:center}
+.pricing-section .eyebrow{font-size:17px;font-weight:600;color:var(--accent2);margin-bottom:8px}
+.pricing-section h2{font-size:48px;font-weight:800;letter-spacing:-2px;margin-bottom:8px;color:var(--white)}
+.pricing-section .subtitle{font-size:21px;font-weight:400;color:var(--muted);margin-bottom:64px}
+.cards-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:880px;margin:0 auto}
+.p-card{background:var(--surface);border-radius:24px;padding:48px 36px;text-align:left;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,0.06);transition:border-color 0.3s,transform 0.3s}
+.p-card:hover{transform:translateY(-4px)}
+.p-card.featured{border-color:var(--accent);background:linear-gradient(180deg,rgba(0,113,227,0.08) 0%,var(--surface) 40%)}
+.p-card .badge{position:absolute;top:20px;right:20px;background:var(--accent);color:#fff;font-size:10px;font-weight:800;padding:4px 10px;border-radius:980px;letter-spacing:1px;text-transform:uppercase}
+.p-card .card-title{font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:12px}
+.p-card.featured .card-title{color:var(--accent2)}
+.p-card .card-price{font-size:56px;font-weight:900;letter-spacing:-3px;color:var(--white);margin-bottom:4px}
+.p-card .card-note{font-size:14px;color:var(--muted);margin-bottom:28px}
+.p-card .card-features{list-style:none;margin-bottom:32px}
+.p-card .card-features li{padding:10px 0;font-size:14px;color:var(--text);display:flex;align-items:center;gap:10px;border-bottom:1px solid rgba(255,255,255,0.04)}
+.p-card .card-features li .check{color:var(--accent2);font-weight:900;font-size:16px}
+.card-action{display:block;width:100%;text-align:center;padding:16px;border-radius:14px;font-size:15px;font-weight:700;cursor:pointer;border:none;transition:all 0.2s;font-family:inherit;letter-spacing:-0.2px}
+.card-action.primary{background:var(--accent);color:#fff}
+.card-action.primary:hover{background:var(--accent2)}
+.card-action.secondary{background:transparent;color:var(--accent2);border:2px solid rgba(0,113,227,0.4)}
+.card-action.secondary:hover{background:rgba(0,113,227,0.08);border-color:var(--accent)}
+
+/* ── SIZE PICKER ── */
+.size-picker{display:flex;gap:8px;margin:28px 0;flex-wrap:wrap}
+.sz{width:48px;height:48px;border-radius:12px;background:rgba(255,255,255,0.06);border:2px solid transparent;color:var(--muted);font-size:13px;font-weight:700;cursor:pointer;transition:all 0.2s;font-family:inherit;display:flex;align-items:center;justify-content:center}
+.sz:hover{border-color:rgba(255,255,255,0.2);color:var(--white)}
+.sz.active{border-color:var(--accent);color:var(--accent2);background:rgba(0,113,227,0.1)}
+
+/* ── GALLERY STRIP ── */
+.gallery-strip{padding:80px 0;overflow:hidden}
+.gallery-strip h3{text-align:center;font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:2px;margin-bottom:32px}
+.gallery-scroll{display:flex;gap:16px;padding:0 24px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.gallery-scroll::-webkit-scrollbar{display:none}
+.gallery-scroll img{flex:0 0 auto;width:340px;height:340px;object-fit:cover;border-radius:16px;scroll-snap-align:start;cursor:pointer;transition:transform 0.3s}
+.gallery-scroll img:hover{transform:scale(1.03)}
+
+/* ── BUNDLE SECTION ── */
+.bundle-section{padding:120px 24px;text-align:center}
+.bundle-section h2{font-size:48px;font-weight:800;letter-spacing:-2px;margin-bottom:12px;color:var(--white)}
+.bundle-section p{font-size:17px;color:var(--muted);max-width:500px;margin:0 auto 48px}
+.bundle-section img{width:100%;max-width:640px;border-radius:20px;box-shadow:0 32px 80px rgba(0,0,0,0.4)}
+
+/* ── FOOTER ── */
+footer{padding:60px 24px 32px;text-align:center;border-top:1px solid rgba(255,255,255,0.06)}
+footer .f-brand{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:12px}
+footer .f-brand svg{height:24px}
+footer .f-brand span{font-size:20px;font-weight:800;color:var(--white);letter-spacing:6px}
+footer p{font-size:12px;color:var(--muted);line-height:1.6}
+footer .legal{margin-top:20px;font-size:10px;color:rgba(255,255,255,0.15)}
+
+/* ── STICKY BOTTOM CTA ── */
+.sticky-cta{position:fixed;bottom:0;left:0;right:0;z-index:90;background:rgba(0,0,0,0.85);backdrop-filter:saturate(180%) blur(20px);border-top:1px solid rgba(255,255,255,0.08);padding:12px 24px;display:flex;align-items:center;justify-content:center;gap:20px;transform:translateY(100%);transition:transform 0.4s cubic-bezier(0.16,1,0.3,1)}
+.sticky-cta.show{transform:translateY(0)}
+.sticky-cta .cta-label{font-size:15px;font-weight:600;color:var(--white)}
+.sticky-cta .cta-label span{color:var(--muted);font-weight:400;font-size:13px}
+.sticky-cta .cta-btn{background:var(--accent);color:#fff;border:none;padding:10px 24px;border-radius:980px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit;transition:background 0.2s}
+.sticky-cta .cta-btn:hover{background:var(--accent2)}
+
+/* ── LIGHTBOX ── */
+.lb{position:fixed;inset:0;background:rgba(0,0,0,0.92);backdrop-filter:blur(20px);z-index:200;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity 0.3s}
+.lb.open{opacity:1;pointer-events:auto}
+.lb img{max-width:90vw;max-height:85vh;border-radius:16px}
+.lb-x{position:absolute;top:20px;right:24px;background:rgba(255,255,255,0.1);border:none;color:#fff;width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer}
+
+/* ── TOAST ── */
+.toast{position:fixed;top:60px;left:50%;transform:translateX(-50%) translateY(-60px);z-index:300;background:var(--surface2);color:var(--white);padding:10px 24px;border-radius:980px;font-size:13px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,0.5);transition:transform 0.4s cubic-bezier(0.16,1,0.3,1);pointer-events:none;border:1px solid rgba(255,255,255,0.08)}
+.toast.show{transform:translateX(-50%) translateY(0)}
+
+/* ── REVEAL ANIMATION ── */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 0.8s cubic-bezier(0.16,1,0.3,1),transform 0.8s cubic-bezier(0.16,1,0.3,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:768px){
+  .showcase-block{grid-template-columns:1fr;gap:40px}
+  .showcase-block.reverse{direction:ltr}
+  .cards-row{grid-template-columns:1fr}
+  .stats-inner{grid-template-columns:1fr 1fr}
+  .nav-right a:not(.nav-buy){display:none}
+  .hero h1{letter-spacing:-1.5px}
+  .gallery-scroll img{width:280px;height:280px}
+}
+</style>
+</head>
+<body>
+
+<!-- Nav -->
+<nav>
+  <div class="nav-brand">
+    <!-- RFLXT Fendi-style monogram -->
+    <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+          <stop offset="100%" style="stop-color:#a0a0a5;stop-opacity:1" />
+        </linearGradient>
+      </defs>
+      <!-- Mirrored R monogram (Fendi-style) -->
+      <rect x="0" y="8" width="2" height="24" fill="url(#brandGrad)" rx="1"/>
+      <rect x="0" y="8" width="12" height="2" fill="url(#brandGrad)" rx="1"/>
+      <rect x="0" y="18" width="10" height="2" fill="url(#brandGrad)" rx="1"/>
+      <rect x="10" y="8" width="2" height="12" fill="url(#brandGrad)" rx="1"/>
+      <line x1="0" y1="32" x2="12" y2="20" stroke="url(#brandGrad)" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Divider -->
+      <rect x="18" y="12" width="1" height="18" fill="rgba(255,255,255,0.15)" rx="0.5"/>
+      <!-- RFLXT text -->
+      <text x="26" y="28" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="18" font-weight="800" letter-spacing="5" fill="url(#brandGrad)">RFLXT</text>
+    </svg>
+  </div>
+  <div class="nav-right">
+    <a href="#details">Details</a>
+    <a href="#gallery-strip">Gallery</a>
+    <a href="#pricing">Buy</a>
+    <a href="#pricing" class="nav-buy">Shop Now</a>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-eyebrow">RFLXT · Limited to 500 Pieces</div>
+  <h1>The Collection.</h1>
+  <p class="hero-sub">Heritage meets the street.</p>
+  <div class="hero-image-wrap" style="cursor:pointer" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">
+    <img src="assets/jacket-hero.jpg" alt="RFLXT Varsity Jacket">
+  </div>
+  <div class="hero-scroll">
+    Scroll to explore
+    <div class="chevron">↓</div>
+  </div>
+</section>
+
+<!-- ═══ SHOWCASE: JACKET ═══ -->
+<div class="showcase" id="details">
+  <div class="showcase-block reveal">
+    <div class="showcase-img" style="cursor:pointer" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">
+      <img src="assets/jacket-back.png" alt="Back embroidery detail">
+    </div>
+    <div class="showcase-text">
+      <div class="label">RFLXT · The Jacket</div>
+      <h2>Worn by those who refuse to follow.</h2>
+      <p>Premium black wool body. Cream genuine leather sleeves. Every inch hand-embroidered with iconic psychedelic artwork and Atlantic Records branding. This isn't merch — it's a statement.</p>
+    </div>
+  </div>
+
+  <div class="showcase-block reverse reveal">
+    <div class="showcase-img" style="cursor:pointer" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">
+      <img src="assets/detail-closeup.png" alt="Embroidery closeup">
+    </div>
+    <div class="showcase-text">
+      <div class="label">The Craft</div>
+      <h2>12,000 stitches. Zero compromises.</h2>
+      <p>Each jacket takes 40+ hours of hand-embroidery. Chenille lettering, thread-painted portraits, and metallic accents create a wearable masterpiece that gets better with every wear.</p>
+    </div>
+  </div>
+
+  <div class="showcase-block reveal">
+    <div class="showcase-img" style="cursor:pointer" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">
+      <img src="assets/pendant-chain.jpg" alt="Freedom pendant chain">
+    </div>
+    <div class="showcase-text">
+      <div class="label">The Pendant</div>
+      <h2>"Freedom" — in 14K gold and diamonds.</h2>
+      <p>Hand-painted enamel over 14K solid gold. Set with genuine diamonds and sapphires. The psychedelic artwork brought to life as a wearable sculpture. Included in the Mystery Box.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ STATS ═══ -->
+<section class="stats reveal">
+  <div class="stats-inner">
+    <div><div class="stat-num">500</div><div class="stat-label">Pieces worldwide</div></div>
+    <div><div class="stat-num">40+</div><div class="stat-label">Hours per jacket</div></div>
+    <div><div class="stat-num">14K</div><div class="stat-label">Solid gold pendant</div></div>
+    <div><div class="stat-num">12K</div><div class="stat-label">Hand-stitches</div></div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY STRIP ═══ -->
+<section class="gallery-strip" id="gallery-strip">
+  <h3>Gallery</h3>
+  <div class="gallery-scroll">
+    <img src="assets/jacket-hero.jpg" alt="Front" onclick="openLB(this.src)">
+    <img src="assets/jacket-back.png" alt="Back" onclick="openLB(this.src)">
+    <img src="assets/detail-closeup.png" alt="Detail" onclick="openLB(this.src)">
+    <img src="assets/pendant-chain.jpg" alt="Pendant" onclick="openLB(this.src)">
+    <img src="assets/full-package.png" alt="Package" onclick="openLB(this.src)">
+  </div>
+</section>
+
+<!-- ═══ PRICING ═══ -->
+<section class="pricing-section reveal" id="pricing">
+  <div class="eyebrow">RFLXT · Choose yours</div>
+  <h2>Two tiers. One legacy.</h2>
+  <p class="subtitle">Jacket from $149. Mystery Box $399.</p>
+
+  <div class="cards-row">
+    <!-- JACKET ONLY -->
+    <div class="p-card">
+      <div class="card-title">Jacket Only</div>
+      <div class="card-price">$149</div>
+      <div class="card-note">+ $14.99 shipping</div>
+
+      <div style="margin-bottom:20px">
+        <div style="font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">Size</div>
+        <div class="size-picker" id="sizePickerJacket">
+          <button class="sz" onclick="pickSize('jacket',this,'S')">S</button>
+          <button class="sz active" onclick="pickSize('jacket',this,'M')">M</button>
+          <button class="sz" onclick="pickSize('jacket',this,'L')">L</button>
+          <button class="sz" onclick="pickSize('jacket',this,'XL')">XL</button>
+          <button class="sz" onclick="pickSize('jacket',this,'2XL')">2XL</button>
+        </div>
+      </div>
+
+      <ul class="card-features">
+        <li><span class="check">✓</span> RFLXT varsity jacket</li>
+        <li><span class="check">✓</span> Wool & genuine leather</li>
+        <li><span class="check">✓</span> Hand-embroidered artwork</li>
+        <li><span class="check">✓</span> Certificate of authenticity</li>
+        <li><span class="check">✓</span> Premium dust bag</li>
+      </ul>
+      <button class="card-action secondary" onclick="buy('jacket')">Add to Bag — $149</button>
+    </div>
+
+    <!-- FULL PACKAGE -->
+    <div class="p-card featured">
+      <div class="badge">🎁 Mystery</div>
+      <div class="card-title">The Mystery Box</div>
+      <div class="card-price">$399</div>
+      <div class="card-note">Free worldwide shipping</div>
+
+      <div style="margin-bottom:20px">
+        <div style="font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">Size</div>
+        <div class="size-picker" id="sizePickerPackage">
+          <button class="sz" onclick="pickSize('package',this,'S')">S</button>
+          <button class="sz active" onclick="pickSize('package',this,'M')">M</button>
+          <button class="sz" onclick="pickSize('package',this,'L')">L</button>
+          <button class="sz" onclick="pickSize('package',this,'XL')">XL</button>
+          <button class="sz" onclick="pickSize('package',this,'2XL')">2XL</button>
+        </div>
+      </div>
+
+      <ul class="card-features">
+        <li><span class="check">✓</span> RFLXT varsity jacket</li>
+        <li><span class="check">✓</span> Wool & genuine leather</li>
+        <li><span class="check">✓</span> Hand-embroidered artwork</li>
+        <li><span class="check">✓</span> "Freedom" 14K gold pendant & chain</li>
+        <li><span class="check">✓</span> 3–5 surprise exclusive items</li>
+        <li><span class="check">✓</span> Valued at $600+ retail</li>
+        <li><span class="check">✓</span> Every box is unique</li>
+        <li><span class="check">✓</span> Luxury collector's box</li>
+        <li><span class="check">✓</span> Certificate of authenticity</li>
+      </ul>
+      <button class="card-action primary" onclick="buy('package')">🎁 Get the Mystery Box — $399</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ THE MUSEUM — FREEDOM COLLECTION ═══ -->
+<section id="museum" style="position:relative;overflow:hidden;background:#050505">
+  
+  <!-- Museum ambient glow -->
+  <div style="position:absolute;top:0;left:50%;transform:translateX(-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(212,175,55,0.08) 0%,transparent 70%);pointer-events:none"></div>
+  
+  <!-- Museum Header -->
+  <div class="reveal" style="text-align:center;padding:140px 24px 40px">
+    <div style="display:inline-block;border:1px solid rgba(212,175,55,0.25);padding:6px 20px;border-radius:980px;margin-bottom:24px">
+      <span style="font-size:11px;font-weight:700;color:rgba(212,175,55,0.8);letter-spacing:3px;text-transform:uppercase">Exclusive Exhibition</span>
+    </div>
+    <h2 style="font-size:clamp(40px,6vw,64px);font-weight:900;letter-spacing:-2px;color:#fff;margin-bottom:12px;line-height:1">The Freedom Collection</h2>
+    <p style="font-size:17px;color:rgba(212,175,55,0.5);font-weight:500;letter-spacing:1px">A RFLXT Original · Limited to 500 Worldwide</p>
+  </div>
+
+  <!-- Museum Hero Image — Cinematic -->
+  <div class="reveal" style="max-width:720px;margin:0 auto;padding:0 24px;position:relative">
+    <div style="position:relative;border-radius:24px;overflow:hidden;box-shadow:0 60px 120px rgba(0,0,0,0.8),0 0 80px rgba(212,175,55,0.06)">
+      <img src="assets/freedom-collection.jpg" alt="The Freedom Collection" style="width:100%;display:block" onclick="openLB(this.src)">
+      <!-- Museum glass reflection -->
+      <div style="position:absolute;inset:0;background:linear-gradient(165deg,rgba(255,255,255,0.04) 0%,transparent 40%);pointer-events:none"></div>
+    </div>
+    <!-- Museum plaque -->
+    <div style="max-width:480px;margin:40px auto 0;text-align:center;padding:24px 32px;background:rgba(255,255,255,0.02);border:1px solid rgba(212,175,55,0.12);border-radius:16px;backdrop-filter:blur(10px)">
+      <div style="font-size:10px;color:rgba(212,175,55,0.6);letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:8px">Museum Plaque</div>
+      <div style="font-size:20px;font-weight:800;color:#fff;margin-bottom:4px;letter-spacing:-0.5px">"Freedom"</div>
+      <div style="font-size:13px;color:var(--muted);line-height:1.5">14K solid gold pendant · Hand-painted enamel · Genuine diamonds &amp; sapphires<br>Varsity jacket · Premium wool &amp; leather · 12,000+ hand stitches</div>
+    </div>
+  </div>
+
+  <!-- Museum Info Cards -->
+  <div class="reveal" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;max-width:720px;margin:64px auto 0;padding:0 24px">
+    <div style="background:rgba(255,255,255,0.02);padding:32px 20px;text-align:center;border-radius:16px 0 0 16px">
+      <div style="font-size:32px;font-weight:900;color:rgba(212,175,55,0.9);letter-spacing:-1px">500</div>
+      <div style="font-size:11px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-top:4px">Pieces Made</div>
+    </div>
+    <div style="background:rgba(255,255,255,0.02);padding:32px 20px;text-align:center;border-left:1px solid rgba(212,175,55,0.08);border-right:1px solid rgba(212,175,55,0.08)">
+      <div style="font-size:32px;font-weight:900;color:rgba(212,175,55,0.9);letter-spacing:-1px">$600+</div>
+      <div style="font-size:11px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-top:4px">Value Inside</div>
+    </div>
+    <div style="background:rgba(255,255,255,0.02);padding:32px 20px;text-align:center;border-radius:0 16px 16px 0">
+      <div style="font-size:32px;font-weight:900;color:rgba(212,175,55,0.9);letter-spacing:-1px">&infin;</div>
+      <div style="font-size:11px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-top:4px">Each Unique</div>
+    </div>
+  </div>
+
+  <!-- Museum CTA -->
+  <div class="reveal" style="text-align:center;padding:64px 24px 120px">
+    <p style="font-size:15px;color:var(--muted);max-width:420px;margin:0 auto 32px;line-height:1.6">Every mystery box includes the jacket + pendant — plus 3–5 exclusive surprise items. <strong style="color:rgba(212,175,55,0.8)">No two boxes are the same.</strong></p>
+    <a href="https://buy.stripe.com/7sYeV64rv9Q99r1fXI8Vi03" style="display:inline-block;background:linear-gradient(135deg,#d4af37,#b8962e);color:#000;padding:18px 56px;border-radius:980px;font-size:16px;font-weight:800;text-decoration:none;letter-spacing:0.5px;box-shadow:0 8px 32px rgba(212,175,55,0.25);transition:all 0.3s" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 12px 40px rgba(212,175,55,0.35)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 32px rgba(212,175,55,0.25)'">🎁 Get the Mystery Box — $399</a>
+    <div style="margin-top:16px;font-size:12px;color:rgba(212,175,55,0.4)">Free worldwide shipping · Certificate of authenticity</div>
+  </div>
+
+</section>
+
+<!-- ═══ BRAND FOOTER ═══ -->
+<footer style="padding:80px 24px 32px;border-top:1px solid rgba(212,175,55,0.08);background:#020202">
+  <div style="max-width:800px;margin:0 auto">
+    <div style="text-align:center;margin-bottom:48px">
+      <img src="assets/rflxt-monogram.png" alt="RFLXT" style="width:80px;margin-bottom:16px">
+      <div style="font-size:13px;color:rgba(212,175,55,0.5);letter-spacing:4px;text-transform:uppercase;font-weight:600">Heritage Meets the Street</div>
+    </div>
+    <div style="display:flex;justify-content:center;gap:32px;flex-wrap:wrap;margin-bottom:40px">
+      <a href="#details" style="color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;transition:color 0.2s" onmouseover="this.style.color='#d4af37'" onmouseout="this.style.color='#86868b'">Details</a>
+      <a href="#gallery-strip" style="color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;transition:color 0.2s" onmouseover="this.style.color='#d4af37'" onmouseout="this.style.color='#86868b'">Gallery</a>
+      <a href="#pricing" style="color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;transition:color 0.2s" onmouseover="this.style.color='#d4af37'" onmouseout="this.style.color='#86868b'">Shop</a>
+      <a href="#museum" style="color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;transition:color 0.2s" onmouseover="this.style.color='#d4af37'" onmouseout="this.style.color='#86868b'">The Museum</a>
+      <a href="mailto:hello@rflxt.com" style="color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;transition:color 0.2s" onmouseover="this.style.color='#d4af37'" onmouseout="this.style.color='#86868b'">Contact</a>
+    </div>
+    <div style="width:40px;height:1px;background:rgba(212,175,55,0.15);margin:0 auto 32px"></div>
+    <div style="text-align:center">
+      <p style="font-size:12px;color:var(--muted);line-height:1.6;margin-bottom:8px">Handcrafted with love for the culture. Ships worldwide from Los Angeles, CA.</p>
+      <p style="font-size:10px;color:rgba(255,255,255,0.15)">&copy; 2026 RFLXT. All rights reserved. A Zay Empire Brand.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky CTA -->
+<div class="sticky-cta" id="stickyCta">
+  <div class="cta-label">🎁 Mystery Box <span>$399 · Free shipping</span></div>
+  <button class="cta-btn" onclick="buy('package')">Get the Mystery Box</button>
+</div>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" onclick="closeLB(event)">
+  <button class="lb-x" onclick="closeLB()">✕</button>
+  <img id="lbImg" src="">
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ── STATE ──
+const sizes = { jacket: 'M', package: 'M' };
+
+// ── SIZE PICKER ──
+function pickSize(tier, el, size) {
+  sizes[tier] = size;
+  const parent = el.parentElement;
+  parent.querySelectorAll('.sz').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+}
+
+// ── BUY → STRIPE ──
+const STRIPE_LINKS = {
+  package: 'https://buy.stripe.com/7sYeV64rv9Q99r1fXI8Vi03',
+  jacket: 'https://rflxtofficial.com/create-checkout-session'
+};
+
+async function buy(tier) {
+  const size = sizes[tier];
+  const label = tier === 'package' ? 'Mystery Box' : 'Jacket Only';
+  const price = tier === 'package' ? 399 : 149;
+  
+  toast(`Processing ${label} (Size ${size})...`);
+
+  if (tier === 'package') {
+    // Log the order then redirect to Stripe Payment Link
+    try {
+      await fetch('https://rflxtofficial.com/api/log-order', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ tier, size, price })
+      });
+    } catch(e) { console.log('Log skipped:', e); }
+    window.location.href = STRIPE_LINKS.package;
+    return;
+  }
+
+  // Jacket uses server checkout session
+  try {
+    const res = await fetch(STRIPE_LINKS.jacket, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ tier, size, price })
+    });
+    if (!res.ok) throw new Error('Server error ' + res.status);
+    const data = await res.json();
+    if (data.url) window.location.href = data.url;
+    else throw new Error('No checkout URL');
+  } catch (err) {
+    console.error(err);
+    toast('Connecting to payment...');
+    setTimeout(() => {
+      alert(`🛒 Checkout — ${label}\n\nSize: ${size}\nTotal: $${price}\n+ $14.99 shipping\n\n⚡ Start the server: cd zeppelin-drop && node server.js`);
+    }, 500);
+  }
+}
+
+// ── LIGHTBOX ──
+function openLB(src) {
+  document.getElementById('lbImg').src = src;
+  document.getElementById('lb').classList.add('open');
+}
+function closeLB(e) {
+  if (e && e.target !== e.currentTarget && !e.target.classList.contains('lb-x')) return;
+  document.getElementById('lb').classList.remove('open');
+}
+
+// ── TOAST ──
+function toast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2800);
+}
+
+// ── SCROLL REVEAL ──
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }});
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+// ── STICKY CTA (appears after scrolling past hero) ──
+const heroEnd = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    document.getElementById('stickyCta').classList.toggle('show', !e.isIntersecting);
+  });
+}, { threshold: 0 });
+heroEnd.observe(document.querySelector('.hero'));
+
+// ── ESC to close lightbox ──
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLB(); });
+</script>
+</body>
+</html>
