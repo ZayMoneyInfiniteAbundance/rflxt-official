@@ -362,7 +362,7 @@ app.post('/webhook', express.raw({ type: 'application/json' }), (req, res) => {
 });
 
 // ═══ START SERVER ═══
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`
   ⚡ RFLXT — The Collection
   ────────────────────────────────
